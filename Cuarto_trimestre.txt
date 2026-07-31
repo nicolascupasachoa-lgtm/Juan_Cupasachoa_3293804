@@ -1,0 +1,5 @@
+TEMAS
+1. Normalización
+2. SQL
+3. Historia de Usuario
+4. Diagrama de Actividades
