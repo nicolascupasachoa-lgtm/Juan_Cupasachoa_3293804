@@ -1,0 +1,3 @@
+1. Base de datos
+2. Python
+3. Conceptos de python
