@@ -10,4 +10,6 @@ print(type(conjunto))
         #self.nombre=nombre
         #self.curso=curso
         #self.ficha=ficha
-    
+
+x=100
+print("x=",x)
