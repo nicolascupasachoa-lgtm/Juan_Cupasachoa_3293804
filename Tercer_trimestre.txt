@@ -1,0 +1,6 @@
+TEMAS
+1. POO
+2. Elementos de casos de uso
+3. Normalización
+4. Base de datos relacionales
+5. Diagramas de secuencia
